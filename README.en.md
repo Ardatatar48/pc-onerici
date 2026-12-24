@@ -72,7 +72,7 @@ sequenceDiagram
 
 ## Security
 
-- **2FA is mandatory in the mobile version** (currently disabled in the PC version): after sign-up the user must enrol a TOTP authenticator (Google/Microsoft Authenticator);
+- **2FA is mandatory**: after sign-up the user must enrol a TOTP authenticator (Google/Microsoft Authenticator);
   every new session requires the 6-digit code. Checkout is refused unless the session is at assurance level `aal2`.
 - **Row Level Security** on every table; users only read their own subscription, notifications and favorites.
   Subscriptions and notifications can only be written by the webhook (service role).
@@ -115,7 +115,7 @@ OneDrive-synced folders.
 The PC version is self-contained — the local server (`server/`) replaces Supabase:
 
 - **Accounts**: scrypt password hashes, HttpOnly + SameSite=Strict session cookie, login rate limiting.
-- **2FA (currently disabled; email + password is enough to sign in)**: the code includes RFC 6238 TOTP (verified against the RFC test vectors), QR code for Google/Microsoft Authenticator,
+- **2FA**: RFC 6238 TOTP (verified against the RFC test vectors), QR code for Google/Microsoft Authenticator,
   ±30 s clock tolerance, a code cannot be reused.
 - **Polar subscription**: the user pastes a Polar sandbox token in ⚙️ Settings; the server creates the
   "PC Önerici Premium" product automatically, opens a hosted checkout, and — because Polar cannot send webhooks
@@ -153,9 +153,6 @@ npm run test:ui          # UI end-to-end with mocked React Native + Supabase: si
 npm run test:web         # PC version in real Chromium (Playwright): guest search → sign-up → 2FA (real QR/TOTP) → Polar → payment → notification
 npm run accuracy         # parser accuracy on tests/fixtures/titles.json (or pass your own labelled JSON)
 ```
-
-Known issue: the sign-up → 2FA test in `tests/server.test.js` fails because 2FA is disabled in the PC version;
-`test:web` expects the same flow.
 
 `tests/fixtures/titles.json` is a curated regression set of 42 titles written in Trendyol/Hepsiburada style.
 Real-world accuracy should be measured on live listings with the in-app **Doğruluk kontrolü** (accuracy check).

@@ -87,7 +87,7 @@ PC ve mobil sürüm aynı motoru (`src/engine`) kullanır:
 | Backend | Yerel Node.js sunucusu (`server/`) | Supabase (`supabase/`) |
 | Veri | `~/.pc-onerici/veri.json` | Postgres + Row Level Security |
 | Ödeme onayı | Polar'ı düzenli sorgulama | İmzalı webhook |
-| 2FA (TOTP) | Şu an kapalı | Zorunlu |
+| 2FA (TOTP) | Zorunlu | Zorunlu |
 
 ## 📱 Mobil sürüm
 
@@ -103,7 +103,7 @@ PC ve mobil sürüm aynı motoru (`src/engine`) kullanır:
 ## 🔒 Güvenlik
 
 - **PC:** şifreler scrypt ile özetlenir, oturum çerezi HttpOnly ve SameSite=Strict'tir, giriş denemeleri sınırlıdır. Sunucu yalnızca `127.0.0.1` üzerinden dinler.
-- **PC'de 2FA:** TOTP kodu projede bulunur ama şu an devre dışıdır; giriş için e-posta ve şifre yeterlidir.
+- **PC'de 2FA:** hesap açarken Google/Microsoft Authenticator gibi bir uygulama bağlanır, her yeni girişte 6 haneli kod istenir. Misafir kullanımda gerekmez.
 - **Mobil:** 2FA zorunludur, tablolar Row Level Security ile korunur, webhook imzaları HMAC-SHA256 ile doğrulanır.
 
 ## 🧪 Testler
@@ -116,8 +116,6 @@ npm run test:web   # Playwright ile tarayıcı testi (sunucu ayrıca başlatılm
 ```
 
 `npm test` için **Node.js 22.18+** gerekir, çünkü webhook testleri TypeScript dosyalarını doğrudan yükler.
-
-**Bilinen durum:** `tests/server.test.js` içindeki kayıt → 2FA testi, PC sürümünde 2FA kapalı olduğu için başarısız olur. `test:web` de aynı akışı bekler.
 
 ## 📁 Proje yapısı
 

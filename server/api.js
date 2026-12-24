@@ -38,8 +38,7 @@ export function createApi({ store, polar, now = () => Date.now() }) {
     if (now() - s.createdAt > SESSION_MS || !data.users[s.userId]) { delete data.sessions[token]; save(); return null; }
     return { token, s, user: data.users[s.userId] };
   }
-  // 2FA kapalı: e-posta + şifre ile giriş yeterli.
-  const stageOf = sess => (!sess ? 'signedOut' : 'ready');
+  const stageOf = sess => (!sess ? 'signedOut' : !(sess.user.totp && sess.user.totp.verified) ? 'needsEnroll' : sess.s.aal !== 'aal2' ? 'needsVerify' : 'ready');
   function ready(req) {
     const sess = session(req);
     if (stageOf(sess) !== 'ready') throw new HttpError(401, 'Giriş yapman ve 2FA kodunu girmen gerekiyor.');
