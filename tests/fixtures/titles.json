@@ -1,0 +1,338 @@
+[
+ {
+  "title": "Lenovo LOQ 15IRX9 Intel Core i5 13450HX 16GB 512GB SSD RTX4050 6GB 15.6\" FHD 144Hz FreeDos Laptop",
+  "cpu": "Intel Core i5-13450HX",
+  "gpu": "RTX 4050",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "ASUS TUF Gaming F15 FX507ZV4 Intel Core i7-12700H 16 GB 512 GB SSD RTX 4060 15.6\" 144Hz W11 Laptop",
+  "cpu": "Intel Core i7-12700H",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "MSI Thin GF63 12UC i5-12450H 8GB 512GB SSD 4GB RTX3050 15.6\" FHD 144Hz Win11 Home Gaming Laptop",
+  "cpu": "Intel Core i5-12450H",
+  "gpu": "RTX 3050",
+  "ram": 8,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Casper Excalibur G911.1345-BVJ0X-B Intel Core i5 13420H 16GB RAM 500GB NVMe SSD 6GB RTX 4050 15.6\" W11 Laptop",
+  "cpu": "Intel Core i5-13420H",
+  "gpu": "RTX 4050",
+  "ram": 16,
+  "ssd": 500,
+  "type": "laptop"
+ },
+ {
+  "title": "Monster Abra A5 V21.2.1 Intel Core i5-13500H 16GB DDR4 500GB SSD 6GB RTX4050 15.6\" 144Hz FreeDOS Oyun Bilgisayarı",
+  "cpu": "Intel Core i5-13500H",
+  "gpu": "RTX 4050",
+  "ram": 16,
+  "ssd": 500,
+  "type": "laptop"
+ },
+ {
+  "title": "HP Victus 15-fb2041nt AMD Ryzen 5 8645HS 16GB 512GB SSD RTX 4050 6GB 15.6\" 144Hz FreeDos Dizüstü Bilgisayar",
+  "cpu": "AMD Ryzen 5 8645HS",
+  "gpu": "RTX 4050",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Acer Nitro V 15 ANV15-51 Intel Core i7 13620H 16GB 1TB SSD RTX 4060 8GB 15.6\" FHD 144Hz Windows 11 Laptop",
+  "cpu": "Intel Core i7-13620H",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo IdeaPad Slim 3 15IAH8 Intel Core i5-12450H 8GB 512GB SSD 15.6\" FHD Windows 11 Laptop 83ER00EVTX",
+  "cpu": "Intel Core i5-12450H",
+  "gpu": "Intel UHD",
+  "ram": 8,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Asus Vivobook 15 X1504ZA Intel Core i3-1215U 8GB 256GB SSD 15.6\" FHD FreeDOS Notebook",
+  "cpu": "Intel Core i3-1215U",
+  "gpu": "Intel UHD",
+  "ram": 8,
+  "ssd": 256,
+  "type": "laptop"
+ },
+ {
+  "title": "Apple MacBook Air M2 Çip 8GB 256GB SSD macOS 13.6\" Gece Yarısı Dizüstü Bilgisayar MLY33TU/A",
+  "cpu": "Apple M2",
+  "gpu": "Apple M2 GPU",
+  "ram": 8,
+  "ssd": 256,
+  "type": "laptop"
+ },
+ {
+  "title": "Apple MacBook Pro M3 Pro 18GB 512GB SSD 14\" Uzay Siyahı",
+  "cpu": "Apple M3 Pro",
+  "gpu": "Apple M3 Pro GPU",
+  "ram": 18,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Dell Vostro 3520 Intel Core i5 1235U 8GB 512GB SSD 15.6\" FHD Ubuntu Laptop",
+  "cpu": "Intel Core i5-1235U",
+  "gpu": "Intel Iris Xe",
+  "ram": 8,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "HP 250 G9 Intel Core i5 1235U 16GB 512GB SSD Iris Xe 15.6\" FreeDOS",
+  "cpu": "Intel Core i5-1235U",
+  "gpu": "Intel Iris Xe",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo Legion Pro 5 16IRX9 Intel Core i9-14900HX 32GB 1TB SSD RTX 4070 8GB 140W 16\" WQXGA 240Hz Laptop",
+  "cpu": "Intel Core i9-14900HX",
+  "gpu": "RTX 4070",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "ASUS ROG Strix G16 G614JV Intel Core i7 13650HX 16GB 1TB SSD RTX4060 16\" 165Hz Windows 11 Gaming Laptop",
+  "cpu": "Intel Core i7-13650HX",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "MSI Katana 15 B13VFK-1416XTR i7-13620H 16 GB 1 TB SSD 8GB RTX4060 15.6\" 144Hz FreeDOS",
+  "cpu": "Intel Core i7-13620H",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Huawei MateBook D16 Intel Core i5-12450H 16 GB RAM 512 GB SSD 16 inç Win11 Laptop",
+  "cpu": "Intel Core i5-12450H",
+  "gpu": "Intel UHD",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Asus Zenbook 14 OLED UX3405MA Intel Core Ultra 7 155H 16GB 1TB SSD 14\" 3K OLED Windows 11",
+  "cpu": "Intel Core Ultra 7 155H",
+  "gpu": "Intel Arc (dahili)",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo Yoga Slim 7 Intel Core Ultra 7 258V 32GB 1TB SSD 14\" OLED Copilot+ PC Laptop",
+  "cpu": "Intel Core Ultra 7 258V",
+  "gpu": "Intel Arc 140V",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "ASUS Vivobook S 14 OLED AMD Ryzen AI 9 HX 370 32GB 1TB SSD 14\" Windows 11 Home",
+  "cpu": "AMD Ryzen AI 9 HX 370",
+  "gpu": "Radeon 890M",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Acer Aspire 3 A315 AMD Ryzen 5 7520U 8GB LPDDR5 512GB SSD 15.6\" FHD Windows 11",
+  "cpu": "AMD Ryzen 5 7520U",
+  "gpu": "Radeon (dahili)",
+  "ram": 8,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo IdeaPad Gaming 3 AMD Ryzen 5 5600H 8GB 512GB SSD GTX1650 4GB 15.6\" FHD 120Hz",
+  "cpu": "AMD Ryzen 5 5600H",
+  "gpu": "GTX 1650",
+  "ram": 8,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "HP Victus 16 AMD Ryzen 7 7840HS 16GB 1TB SSD 8GB RTX 4060 16.1\" 165Hz FreeDOS",
+  "cpu": "AMD Ryzen 7 7840HS",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo LOQ 15ARP9 AMD Ryzen 7 7435HS 16GB 1TB SSD RTX 4060 8GB 15.6\" 144Hz FreeDOS",
+  "cpu": "AMD Ryzen 7 7435HS",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Casper Nirvana C370 Intel Celeron N4020 4GB 128GB SSD 14\" W11 Pro Laptop",
+  "cpu": "Celeron/Pentium/Athlon",
+  "gpu": "Dahili grafik",
+  "ram": 4,
+  "ssd": 128,
+  "type": "laptop"
+ },
+ {
+  "title": "Gaming Oyun Bilgisayarı Intel Core i5 12400F 16GB DDR4 512GB NVMe SSD RTX 3060 12GB Masaüstü PC",
+  "cpu": "Intel Core i5-12400F",
+  "gpu": "RTX 3060",
+  "ram": 16,
+  "ssd": 512,
+  "type": "desktop"
+ },
+ {
+  "title": "Game Garaj AMD Ryzen 7 7800X3D 32GB DDR5 1TB M.2 SSD RTX 4070 Super 12GB Gaming Bilgisayar Kasa",
+  "cpu": "AMD Ryzen 7 7800X3D",
+  "gpu": "RTX 4070 Super",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "desktop"
+ },
+ {
+  "title": "Masaüstü Oyun Bilgisayarı Ryzen 5 5600 16GB 500GB SSD RX 6600 8GB",
+  "cpu": "AMD Ryzen 5 5600",
+  "gpu": "RX 6600",
+  "ram": 16,
+  "ssd": 500,
+  "type": "desktop"
+ },
+ {
+  "title": "Intel Core i7-14700F 32GB DDR5 2TB SSD RTX 4070 Ti Super 16GB Gaming PC",
+  "cpu": "Intel Core i7-14700F",
+  "gpu": "RTX 4070 Ti Super",
+  "ram": 32,
+  "ssd": 2048,
+  "type": "desktop"
+ },
+ {
+  "title": "AMD Ryzen 5 7600 32GB DDR5 1TB SSD RX 7800 XT 16GB Oyun Bilgisayarı Masaüstü",
+  "cpu": "AMD Ryzen 5 7600",
+  "gpu": "RX 7800 XT",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "desktop"
+ },
+ {
+  "title": "Dell OptiPlex 7010 SFF Intel Core i5-13500 8GB 256GB SSD Windows 11 Pro Masaüstü Bilgisayar",
+  "cpu": "Intel Core i5-13500",
+  "gpu": "Intel UHD",
+  "ram": 8,
+  "ssd": 256,
+  "type": "desktop"
+ },
+ {
+  "title": "Lenovo IdeaCentre AIO 3 Intel Core i5 1235U 8GB 512GB SSD 23.8\" All In One Bilgisayar",
+  "cpu": "Intel Core i5-1235U",
+  "gpu": "Intel Iris Xe",
+  "ram": 8,
+  "ssd": 512,
+  "type": "desktop"
+ },
+ {
+  "title": "Mini PC Intel N100 16GB 512GB SSD Windows 11 Pro",
+  "cpu": "Intel N100",
+  "gpu": "Intel UHD",
+  "ram": 16,
+  "ssd": 512,
+  "type": "desktop"
+ },
+ {
+  "title": "Apple Mac mini M4 16GB 256GB SSD",
+  "cpu": "Apple M4",
+  "gpu": "Apple M4 GPU",
+  "ram": 16,
+  "ssd": 256,
+  "type": "desktop"
+ },
+ {
+  "title": "HP 15-fd0034nt Intel Core i7 1355U 16GB 512GB SSD MX550 2GB 15.6\" FreeDOS",
+  "cpu": "Intel Core i7-1355U",
+  "gpu": "MX550",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Acer Aspire 7 A715 Intel Core i5 12450H 16GB 512GB SSD RTX 2050 4GB 15.6\" FreeDOS",
+  "cpu": "Intel Core i5-12450H",
+  "gpu": "RTX 2050",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "MSI Cyborg 15 A13VE-1009XTR Intel Core i7-13620H 16GB 512GB SSD RTX 4050 6GB 15.6\" 144Hz",
+  "cpu": "Intel Core i7-13620H",
+  "gpu": "RTX 4050",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Asus TUF Gaming A15 FA507NV Ryzen 7 7735HS 16GB 512GB SSD RTX4060 15.6\" 144Hz",
+  "cpu": "AMD Ryzen 7 7735HS",
+  "gpu": "RTX 4060",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Lenovo ThinkPad E14 Gen 5 Intel Core i7-1355U 16GB 512GB SSD 14\" WUXGA Windows 11 Pro",
+  "cpu": "Intel Core i7-1355U",
+  "gpu": "Intel Iris Xe",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "Microsoft Surface Laptop 7 Snapdragon X Elite 16GB 512GB SSD 13.8\" Copilot+ PC",
+  "cpu": "Snapdragon X Elite",
+  "gpu": "Dahili grafik",
+  "ram": 16,
+  "ssd": 512,
+  "type": "laptop"
+ },
+ {
+  "title": "MSI Sword 16 HX Intel Core i7 14700HX 32GB 1TB SSD RTX 4070 8GB 16\" 240Hz Windows 11",
+  "cpu": "Intel Core i7-14700HX",
+  "gpu": "RTX 4070",
+  "ram": 32,
+  "ssd": 1024,
+  "type": "laptop"
+ },
+ {
+  "title": "Excalibur G770.1245-8VH0X-B Intel Core i5-12450H 8 GB RAM 500 GB SSD 4 GB GTX1650 15.6\" Win11",
+  "cpu": "Intel Core i5-12450H",
+  "gpu": "GTX 1650",
+  "ram": 8,
+  "ssd": 500,
+  "type": "laptop"
+ }
+]

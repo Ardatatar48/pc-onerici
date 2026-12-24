@@ -1,0 +1,28 @@
+{
+  "name": "pc-onerici",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "main": "App.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "accuracy": "node scripts/accuracy.mjs",
+    "bundle:snack": "node scripts/bundle-snack.mjs",
+    "test:ui": "node tests/ui/e2e.cjs && node tests/ui/e2e.cjs configured",
+    "test:web": "python3 tests/web/e2e_web.py"
+  },
+  "dependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*",
+    "@supabase/supabase-js": "^2",
+    "@react-native-async-storage/async-storage": "*"
+  },
+  "devDependencies": {
+    "@babel/core": "^7",
+    "@babel/preset-env": "^7",
+    "@babel/preset-react": "^7",
+    "react-test-renderer": "18"
+  }
+}
