@@ -2,6 +2,8 @@
 
 [Türkçe](README.md)
 
+Made for the AII452 course.
+
 A mobile app that helps people in Turkey choose a computer. It pulls live listings from **Trendyol** and
 **Hepsiburada**, reads the hardware from each listing title, scores CPU/GPU/RAM/SSD against a benchmark table,
 and recommends three machines for the user's budget: **🏆 the strongest**, **💰 the best value**, and

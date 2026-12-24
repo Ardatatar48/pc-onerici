@@ -6,6 +6,8 @@
 
 Trendyol ve Hepsiburada ilanlarını okur, donanımı ilan başlığından çıkarır, puanlar ve üç net öneri sunar.
 
+AII452 dersi için hazırlanmıştır.
+
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=nodedotjs&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-React%20Native-000020?logo=expo&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-mobil%20backend-3FCF8E?logo=supabase&logoColor=white)
