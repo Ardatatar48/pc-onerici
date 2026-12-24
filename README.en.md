@@ -126,6 +126,22 @@ The PC version is self-contained — the local server (`server/`) replaces Supab
 
 The PC UI (`web/`) reuses the mobile version's engine (`src/engine`) and search pipeline unchanged.
 
+### PC settings
+
+All optional, set as environment variables:
+
+| Variable | What it does | Default |
+|---|---|---|
+| `PORT` | first port to try; if it is busy, the next 20 are tried | `5173` |
+| `NO_OPEN` | when set, the browser does not open by itself | empty |
+| `PCO_DATA` | path of the data file | `~/.pc-onerici/veri.json` |
+| `POLAR_API_URL` | Polar API address | `https://sandbox-api.polar.sh` |
+| `PCO_FAKE_SHOP` | testing: use sample listings instead of the shops | empty |
+| `PCO_FAKE_POLAR` | testing: open a local, fake payment page (use the token `polar_oat_test`) | empty |
+
+The data file is not encrypted and also holds the Polar token entered in Settings, so do not share it.
+Passwords are stored only as hashes.
+
 ## Setup
 
 1. **Supabase**: create a project → SQL Editor → run `supabase/migrations/001_schema.sql`.

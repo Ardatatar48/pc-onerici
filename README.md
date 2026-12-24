@@ -89,6 +89,28 @@ PC ve mobil sürüm aynı motoru (`src/engine`) kullanır:
 | Ödeme onayı | Polar'ı düzenli sorgulama | İmzalı webhook |
 | 2FA (TOTP) | Zorunlu | Zorunlu |
 
+### Arama örnekleri
+
+| Yazdığın | Uygulamanın anladığı |
+|---|---|
+| `60 bine oyun laptopu` | en çok 60 bin TL, oyun, laptop |
+| `40-60 bin arası yazılım için laptop` | 40–60 bin TL, yazılım, laptop |
+| `en az 16 gb ram 1 tb ssd ofis bilgisayarı 30 bin` | en çok 30 bin TL, ofis/okul, 16 GB+ RAM, 1 TB+ SSD |
+| `en az rtx 4060 masaüstü 70 bin` | en çok 70 bin TL, masaüstü, RTX 4060 ve üstü |
+| `14 inç hafif lenovo laptop 45 bin` | en çok 45 bin TL, laptop, 13–14", Lenovo |
+
+### Puan ağırlıkları
+
+| Amaç | İşlemci | Ekran kartı | RAM | SSD |
+|---|---:|---:|---:|---:|
+| Genel | %36 | %34 | %18 | %12 |
+| Oyun | %22 | %60 | %10 | %8 |
+| Yazılım | %45 | %8 | %30 | %17 |
+| Video/Tasarım | %35 | %35 | %20 | %10 |
+| Ofis/Okul | %45 | %5 | %30 | %20 |
+
+Oyun seçilince dahili ekran kartlı bilgisayarlar listeden çıkarılır. Ağırlıklar `src/engine/score.js`, benchmark puanları `src/data/benchmarks.js` dosyasındadır.
+
 ## 📱 Mobil sürüm
 
 1. **Supabase:** yeni bir proje aç ve SQL Editor'da `supabase/migrations/001_schema.sql` dosyasını çalıştır.
@@ -105,6 +127,29 @@ PC ve mobil sürüm aynı motoru (`src/engine`) kullanır:
 - **PC:** şifreler scrypt ile özetlenir, oturum çerezi HttpOnly ve SameSite=Strict'tir, giriş denemeleri sınırlıdır. Sunucu yalnızca `127.0.0.1` üzerinden dinler.
 - **PC'de 2FA:** hesap açarken Google/Microsoft Authenticator gibi bir uygulama bağlanır, her yeni girişte 6 haneli kod istenir. Misafir kullanımda gerekmez.
 - **Mobil:** 2FA zorunludur, tablolar Row Level Security ile korunur, webhook imzaları HMAC-SHA256 ile doğrulanır.
+
+- **PC'de saklanan veriler:** hesaplar, favoriler, fiyat geçmişi ve Ayarlar'a girilen Polar anahtarı `veri.json` dosyasında durur. Dosya şifrelenmez; başkalarıyla paylaşma. Şifrelerin kendisi değil, yalnızca özetleri kaydedilir.
+
+## ⚙️ PC sürümü ayarları
+
+Hepsi isteğe bağlıdır ve ortam değişkeni olarak verilir:
+
+| Değişken | Ne yapar | Varsayılan |
+|---|---|---|
+| `PORT` | Başlangıç portu; doluysa sıradaki 20 port denenir | `5173` |
+| `NO_OPEN` | Doluysa tarayıcı kendiliğinden açılmaz | boş |
+| `PCO_DATA` | Veri dosyasının yolu | `~/.pc-onerici/veri.json` |
+| `POLAR_API_URL` | Polar API adresi | `https://sandbox-api.polar.sh` |
+| `PCO_FAKE_SHOP` | Test: mağaza yerine örnek ilanları kullanır | boş |
+| `PCO_FAKE_POLAR` | Test: yerel, sahte ödeme sayfası açar | boş |
+
+Mağazalara ve Polar'a bağlanmadan denemek için (PowerShell):
+
+```powershell
+$env:PCO_FAKE_SHOP="1"; $env:PCO_FAKE_POLAR="1"; $env:PCO_DATA="$env:TEMP\pco-test.json"; node server.js
+```
+
+Sahte ödeme için Ayarlar'a Polar anahtarı olarak `polar_oat_test` yaz.
 
 ## 🧪 Testler
 
@@ -136,5 +181,7 @@ scripts/, tests/     Yardımcı betikler ve testler
 - Puanlar ve FPS değerleri yaklaşıktır (±%25).
 - Mağazalar sayfa yapısını değiştirirse veya istekleri engellerse ilan çekme bozulabilir. Hepsiburada botları sık engeller.
 - Premium kısıtlamaları istemcide uygulanır; gerçek bir ürün için sunucuda da denetlenmelidir.
+
+- PC sürümünde favori sınırını ve fiyat geçmişini yerel sunucu da denetler; mağaza, sayfa sayısı ve FPS kısıtlamaları yalnızca arayüzdedir.
 
 Bu proje Trendyol veya Hepsiburada ile bağlantılı değildir.
